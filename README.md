@@ -37,7 +37,7 @@
 build.bat
 ```
 
-หรือ push tag `v*` ขึ้น GitHub แล้ว GitHub Actions จะ build และสร้าง release ให้อัตโนมัติ
+หรือแก้เลขเวอร์ชันในไฟล์ `VERSION` แล้ว push ขึ้น `main` จากนั้น GitHub Actions จะ build exe และสร้าง release ให้อัตโนมัติ
 
 ## หมายเหตุ
 
